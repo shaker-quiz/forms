@@ -19,8 +19,6 @@ import POST_city_vk_group_token_Admin from './forms/POST/city/vk_group_token/Adm
 import POST_city_vk_group_token_Organizer from './forms/POST/city/vk_group_token/Organizer.json' with { type: 'json' }
 import POST_city_Admin from './forms/POST/city/Admin.json' with { type: 'json' }
 import POST_city_Organizer from './forms/POST/city/Organizer.json' with { type: 'json' }
-import POST_venue_Admin from './forms/POST/venue/Admin.json' with { type: 'json' }
-import POST_venue_Organizer from './forms/POST/venue/Organizer.json' with { type: 'json' }
 import PATCH_user_Admin from './forms/PATCH/user/Admin.json' with { type: 'json' }
 import PATCH_user_password_Admin from './forms/PATCH/user/password/Admin.json' with { type: 'json' }
 import PATCH_user_role_Admin from './forms/PATCH/user/role/Admin.json' with { type: 'json' }
@@ -72,8 +70,6 @@ export const FormSchema = Object.freeze(
     'POST/city/vk_group_token/Organizer': POST_city_vk_group_token_Organizer,
     'POST/city/Admin': POST_city_Admin,
     'POST/city/Organizer': POST_city_Organizer,
-    'POST/venue/Admin': POST_venue_Admin,
-    'POST/venue/Organizer': POST_venue_Organizer,
     'PATCH/user/Admin': PATCH_user_Admin,
     'PATCH/user/password/Admin': PATCH_user_password_Admin,
     'PATCH/user/role/Admin': PATCH_user_role_Admin,
@@ -127,8 +123,6 @@ export const FormKind = Object.freeze(
     'POST/city/vk_group_token/Organizer': 'Schema',
     'POST/city/Admin': 'Schema',
     'POST/city/Organizer': 'Schema',
-    'POST/venue/Admin': 'Schema',
-    'POST/venue/Organizer': 'Schema',
     'PATCH/user/Admin': 'Schema',
     'PATCH/user/password/Admin': 'Schema',
     'PATCH/user/role/Admin': 'Schema',
